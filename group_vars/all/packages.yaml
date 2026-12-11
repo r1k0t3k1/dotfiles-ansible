@@ -6,14 +6,20 @@ pacman_packages:
   - fzf
   - tmux
   - zsh
+  - zsh-completions 
+  - zsh-syntax-highlighting 
+  - zsh-autosuggestions 
+  - pkgfile
   - firefox
   - obsidian
   - openssh
   - wireguard-tools
   - unzip
+  - remmina
   # locale
   - noto-fonts-cjk
   # develep
   - terraform
   - aws-cli-v2
   - nodejs
+

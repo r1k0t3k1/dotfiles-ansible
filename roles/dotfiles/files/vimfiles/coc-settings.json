@@ -1,4 +1,8 @@
 {
+  "explorer.file.showHiddenFiles": true,
+  "suggest.noselect": false,
+  "suggest.enablePreselect": true,
+
   "languageserver": {
     "terraform": {
       "command": "terraform-ls",
@@ -6,6 +10,11 @@
       "filetypes": ["terraform", "terraform-vars"],
       "initializationOptions": {},
       "settings": {}
+    },
+    "lean4": {
+      "command": "lake",
+      "args": ["serve"],
+      "filetypes": ["lean"]
     }
   },
   "jedi": {
