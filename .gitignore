@@ -1,0 +1,2 @@
+roles/dotfiles/files/vimfiles/pack/*
+roles/dotfiles/files/vimfiles/plugged/*
